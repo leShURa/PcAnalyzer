@@ -1,0 +1,13 @@
+[
+  "Cpu Name = Intel(R) Core(TM) 7 240H",
+  "Cpu Manufacturer = GenuineIntel",
+  "Cpu Number of Cores = 10",
+  "Cpu Number of logical Processors = 16",
+  "Cpu Max Clock speed = 2500 MHz",
+  "Cpu Current Clock speed = 2500 MHZ",
+  "Cpu ID = BFEBFBFF000B06A2",
+  "Cpu socket = U3E1",
+  "Cpu Architecture = 9",
+  "Cpu L2 Cache Size = 9728",
+  "Cpu L3 Cache Size = 24576"
+]

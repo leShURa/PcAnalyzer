@@ -1,0 +1,19 @@
+# IDE/Editor files
+.vs/
+.vscode/
+
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Diagnostic/Temporary files
+*.log
+*.tmp
+*.bak
+*.sqlite
